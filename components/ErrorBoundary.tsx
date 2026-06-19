@@ -28,7 +28,7 @@ export default class ErrorBoundary extends React.Component<Props, State> {
     if (this.state.hasError) {
       return (
         <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-base px-6 text-center">
-          <p className="font-mono text-sm text-accent-cyan">// something broke</p>
+          <p className="font-mono text-sm text-accent-cyan">{"// something broke"}</p>
           <h1 className="font-display text-2xl text-ink">
             This section hit a snag.
           </h1>
